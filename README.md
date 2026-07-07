@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Lusajo</h1>
-<h3 align="center">A beginner exploring mobile dev, cybersecurity & Python</h3>
+<h1 align="center">Hi 👋, I'm Lusajo Kusekwa</h1>
+<h3 align="center">Beginner · Mobile dev · Cybersecurity curious · Python enthusiast</h3>
 
 <p align="center">
   <a href="https://kusekwa.space" target="_blank">
@@ -8,24 +8,22 @@
   <img src="https://komarev.com/ghpvc/?username=thatkidriroo&style=flat-square&color=blue" alt="Profile views">
 </p>
 
-```yaml
-name: Lusajo Kusekwa
-from: Tanzania
-interests:
-  - Mobile development (Flutter)
-  - Cybersecurity
-  - Python scripting
-  - Building random stuff
-learning:
-  - Dart & Flutter
-  - Python for security tools
-  - Networking fundamentals
-goal: Grow one project at a time
-```
+---
+
+**About me**
+
+I'm from Tanzania and I'm just getting started in tech. Right now I'm learning Flutter to build mobile apps, and I've been diving into Python because I want to get into cybersecurity — writing scripts, understanding how things work under the hood, and eventually contributing to security tools. I also enjoy building random stuff just to see if I can. Every project teaches me something new.
+
+**What I'm focused on**
+
+- Improving with Dart and Flutter (building real apps, not just tutorials)
+- Learning Python for automation and security-related scripting
+- Understanding networking basics — because you can't secure what you don't understand
+- Growing in public — one commit at a time
 
 ---
 
-### 🧰 What I'm working with
+### 🧰 Languages & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
@@ -37,14 +35,14 @@ goal: Grow one project at a time
 
 ---
 
-### 📌 Projects
+### 📌 Projects I've worked on
 
-| Project | What it is |
+| Project | What it does |
 |---|---|
-| [Akiba-Flow-App-](https://github.com/thatkidriroo/Akiba-Flow-App-) | Savings tracker built with Flutter |
-| [SaveYourBets](https://github.com/thatkidriroo/SaveYourBets) | Betting tracker built with Flutter |
-| [my-portfolio](https://github.com/thatkidriroo/my-portfolio) | Personal portfolio site |
-| [blog](https://github.com/thatkidriroo/blog) | Blog built with Astro |
+| [Akiba-Flow-App-](https://github.com/thatkidriroo/Akiba-Flow-App-) | A savings tracker built with Flutter — helps you keep tabs on your money |
+| [SaveYourBets](https://github.com/thatkidriroo/SaveYourBets) | A Flutter app for tracking bets. Nothing serious, just a fun idea I wanted to build |
+| [my-portfolio](https://github.com/thatkidriroo/my-portfolio) | My personal portfolio site — HTML/CSS, nothing fancy |
+| [blog](https://github.com/thatkidriroo/blog) | A blog built with Astro. Still figuring out what to write about |
 
 ---
 
