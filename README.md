@@ -1,105 +1,57 @@
-<h1 align="center">Hi 👋, I'm Lusajo D. Kusekwa</h1>
-<h3 align="center">Python Developer & Linux Engineer</h3>
-<h4 align="center">Self-hosted infrastructure · Dodoma, Tanzania</h4>
-
 <p align="center">
-  <a href="https://kusekwa.space" target="_blank">
-    <img src="https://img.shields.io/badge/website-kusekwa.space-blue?style=flat-square&logo=astro" alt="Website">
+  <a href="https://github.com/thatkidriroo">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Lusajo%20Kusekwa" alt="Hello! I&#39;m Lusajo Kusekwa" />
   </a>
-  <a href="mailto:lusajo@kusekwa.space">
-    <img src="https://img.shields.io/badge/email-lusajo@kusekwa.space-red?style=flat-square&logo=gmail" alt="Email">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=thatkidriroo&style=flat-square&color=blue" alt="Profile views">
 </p>
 
----
+### 🚀 About Me
 
-**About me**
+🔭 &nbsp;I'm currently working on **Python projects**  
+🌱 &nbsp;I'm currently learning **Python**  
+👯 &nbsp;I'm looking to collaborate on **Python Projects**
 
-I'm a self-taught technologist based in Dodoma, Tanzania who has always loved pushing boundaries to see where they lead. My journey started as an intern at Sundy Merchant's Company, where I built the discipline and professional foundation that carried me into managing a full self-hosted infrastructure from scratch. Today I run 10+ Docker services, game servers, media streaming, and DNS architecture — all on repurposed hardware that I've brought back to life myself.
+### 🛠️ Tech Stack
 
-I'm currently working toward my Python certification, deepening my Linux system administration skills, and exploring cybersecurity. Whether it's automating workflows, tuning servers, or planning the next homelab expansion, I'm always moving forward. I'm available for freelance or full-time work.
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-**What I'm focused on**
+### 🔗 Connect With Me
 
-- Python scripting and automation (working toward certification)
-- Linux system administration and terminal workflows
-- Docker container orchestration and multi-service stacks
-- Networking fundamentals and Cloudflare architecture
-- Growing in public — one commit at a time
-
----
-
-### 🧰 Skills
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-
-**Linux** — mastered to daily use. My daily driver, my server environment, and the foundation of everything I build. System administration, terminal workflows, systemd, permissions, troubleshooting — I live in it.
-
-**Docker** — intermediate. I write Compose files from scratch, design container networks with isolated bridge setups, manage persistent volumes, and orchestrate multi-service stacks. Every service I run is containerized.
-
-**Python** — entry-level, actively building. Writing scripts, automating tasks, manipulating data, working toward certification.
-
-**Bash** — intermediate. Shell scripting for system maintenance, backups, log rotation, service health checks. The glue that ties my infrastructure together.
-
-**Networking** — intermediate. DNS configuration across domains, VPN with Tailscale, reverse proxy rules, port forwarding, Cloudflare Tunnels. Learned by doing, applied daily.
-
-**Cloudflare** — intermediate. DNS records across subdomains, Cloudflare Tunnels for zero-port-forward access, SSL enforcement, caching rules, email routing.
-
----
-
-### 💼 Experience
-
-**Intern** · Sundy Merchant's Company · 4 months
-Learned what professional life looks like — showing up, communicating clearly, understanding how a real business operates. Built workplace discipline, operational awareness, and the confidence to speak up.
-
-**Homelab Engineer** · Independent · Ongoing
-Designed, built, and maintain a complete self-hosted infrastructure stack from absolute zero — no budget, just repurposed hardware. Media servers with the full *arr stack, dedicated game servers, Cloudflare tunnel architecture, and a growing ecosystem of Docker services.
-
----
-
-### 📌 Projects
-
-#### Homelab Infrastructure
-The *arr stack running 10+ Docker services — **Sonarr** for TV, **Radarr** for movies, **Lidarr** for music, **Prowlarr** for indexer aggregation, **Jellyfin** for streaming with hardware-accelerated transcoding. All managed through **Dockge** with remote access secured via **Tailscale**.
-
-#### kusekwa.space
-Every homelab service has its own subdomain, SSL enforced through Cloudflare Tunnel, and custom email routing — not a single port forwarded to the public internet. DNS records, tunnel config, caching rules, bot management — all from one Cloudflare dashboard.
-
-#### Game Server
-Built on **Pelican Panel** with the **Wings** daemon — full game server management with modpack installation, automated backups, player whitelisting, and live console access. Currently hosting Minecraft but the setup is game-agnostic.
-
-#### Other projects
-| Project | What it does |
-|---|---|
-| [Akiba-Flow-App-](https://github.com/thatkidriroo/Akiba-Flow-App-) | A savings tracker built with Flutter |
-| [SaveYourBets](https://github.com/thatkidriroo/SaveYourBets) | A Flutter app for tracking bets |
-| [my-portfolio](https://github.com/thatkidriroo/my-portfolio) | Personal portfolio site |
-| [blog](https://github.com/thatkidriroo/blog) | Blog built with Astro |
-
----
+<p align="left">
+  <a href="https://instagram.com/lusajo.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@lusajo.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://kusekwa.space" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:lusajo@kusekwa.space" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://gh-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="150"/>
-  <img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150"/>
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=thatkidriroo&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+</p>
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thatkidriroo&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+</p>
+
+### 💭 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 </p>
 
 ---
-
-<p align="center">
-  <a href="https://kusekwa.space">kusekwa.space</a> ·
-  <a href="mailto:lusajo@kusekwa.space">lusajo@kusekwa.space</a> ·
-  <b>thatkidriroo</b>
-</p>
+<p align="center"><i>⭐️ From <a href="https://github.com/thatkidriroo">thatkidriroo</a></i></p>
