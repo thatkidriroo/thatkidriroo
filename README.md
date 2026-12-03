@@ -51,16 +51,19 @@
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-  <a href="https://github.com/thatkidriroo/my-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thatkidriroo&repo=my-portfolio&hide_border=true&theme=transparent" width="100%" alt="my-portfolio repository card" />
+<td width="62%" valign="top">
+  <a href="https://kusekwa.space">
+    <img src="./assets/kusekwa-space.png" width="100%" alt="Preview of kusekwa.space" />
   </a>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/thatkidriroo/my-portfolio">my-portfolio</a></h3>
-<p>A personal portfolio project showcasing my work and direction as a developer.</p>
-<p><sub>HTML · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/thatkidriroo/my-portfolio">View repository →</a></p>
+<td width="38%" valign="top">
+  <h3><a href="https://kusekwa.space">kusekwa.space</a></h3>
+  <p>My personal space on the web — a live portfolio presenting my work, skills, and the systems I build.</p>
+  <p>
+    <a href="https://kusekwa.space"><strong>Live site →</strong></a><br />
+    <a href="https://github.com/thatkidriroo/my-portfolio">Source repository →</a>
+  </p>
+  <p><sub>HTML · Personal portfolio · Public</sub></p>
 </td>
 </tr>
 </table>
