@@ -117,7 +117,13 @@
   <p>Live TV integrated into Jellyfin through Dispatcharr, with channel management and EPG handling for a cable-like streaming experience.</p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://spotify.kusekwa.space"><img src="./assets/spotify-kusekwa-space.png" width="100%" alt="Spotify AI Agent" /></a>
+  <p align="center">
+    <a href="https://spotify.kusekwa.space">
+      <img src="https://cdn.simpleicons.org/spotify/1DB954" height="72" alt="Spotify logo" />
+      &nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/mistralai" height="72" alt="Mistral logo" />
+    </a>
+  </p>
   <h3><a href="https://spotify.kusekwa.space">Spotify AI Agent</a></h3>
   <p><sub>FastAPI · Mistral · SSE</sub></p>
   <p>An AI-powered Spotify assistant built with Python, FastAPI, and Mistral, streaming responses live and deployed publicly in my infrastructure.</p>
