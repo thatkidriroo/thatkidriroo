@@ -71,16 +71,6 @@
   <img src="https://skillicons.dev/icons?i=dart,html,cpp,astro,css,js,ts,git,github,vscode&perline=10" alt="Technical toolkit icons" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>43% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>Astro</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>8% of public code</sub></td>
-</tr>
-</table>
-
 ## Consistency signal
 
 <p align="center">
