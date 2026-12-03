@@ -3,84 +3,64 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · thatkidriroo</sub></p>
+<p><sub>RECRUITER SIGNAL BRIEF</sub></p>
 <h1>Lusajo Kusekwa</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h3>Frontend / Full-Stack Engineer</h3>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/thatkidriroo">GitHub</a> &nbsp;·&nbsp; <a href="https://kusekwa.space">Website</a></p>
+<p>
+  <a href="https://github.com/thatkidriroo">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://kusekwa.space">Website</a>
+</p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/192436390?u=46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0&amp;v=4" width="180" alt="Lusajo Kusekwa GitHub avatar" />
+<img src="https://avatars.githubusercontent.com/u/192436390?u=46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0&v=4" width="180" alt="Lusajo Kusekwa avatar" />
 </td>
 </tr>
 </table>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+## What teams can evaluate quickly
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Dart · HTML · C++</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer focused on clean, practical interfaces.</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 public repositories · 1 star</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>107 contributions · 26 active days</p></td>
 </tr>
 </table>
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
+## Proof at a glance
 
 <table width="100%">
 <tr>
 <td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Star</sub></td>
 <td width="25%" align="center"><strong>107</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thatkidriroo"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Lusajo Kusekwa GitHub proof metrics" />
-</picture></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="Lusajo Kusekwa GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&hide_border=true&theme=transparent" height="165" alt="Lusajo Kusekwa top languages" />
 </p>
 
-<h2>Selected work</h2>
+## Selected work
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&repos=thatkidriroo%2Fmy-portfolio&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&repos=thatkidriroo%2Fmy-portfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="Lusajo Kusekwa selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
+<td width="100%" valign="top">
 <h3><a href="https://github.com/thatkidriroo/my-portfolio">my-portfolio</a></h3>
-<p>A selected public project.</p>
+<p>A personal portfolio project showcasing my work and direction as a developer.</p>
 <p><sub>HTML · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/thatkidriroo/my-portfolio">Read the repository →</a></p>
+<p><a href="https://github.com/thatkidriroo/my-portfolio">View repository →</a></p>
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Lusajo Kusekwa technology stack" />
-</picture>
-</p>
+## Technical toolkit
 
 <table width="100%">
 <tr>
@@ -92,22 +72,25 @@
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
+## Consistency signal
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Lusajo Kusekwa contribution activity" />
-</picture>
+  <img src="https://ghchart.rshah.org/thatkidriroo" width="100%" alt="Lusajo Kusekwa contribution chart" />
 </p>
 
-<hr />
+---
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/thatkidriroo">GitHub</a><br /><a href="https://kusekwa.space">Website</a></td>
+<td width="62%" valign="middle">
+<h2>Let’s build something useful</h2>
+<p>Open to thoughtful teams, ambitious products, and meaningful engineering work.</p>
+</td>
+<td width="38%" valign="middle" align="right">
+<a href="https://github.com/thatkidriroo">GitHub</a><br />
+<a href="https://kusekwa.space">Website</a>
+</td>
 </tr>
 </table>
 
-<p align="center"><sub>Lusajo Kusekwa · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thatkidriroo">GitSkins</a></sub></p>
+<p align="center"><sub>Lusajo Kusekwa · Frontend / Full-Stack Engineer</sub></p>
