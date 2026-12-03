@@ -85,21 +85,13 @@
 <td width="50%" valign="top">
   <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Homelab Infrastructure" />
   <h3>Homelab Infrastructure</h3>
-  <p>
-    <img src="https://img.shields.io/badge/*arr_stack-111111?style=flat-square" alt="*arr stack" />
-    <img src="https://img.shields.io/badge/10%2B_services-1f6feb?style=flat-square" alt="10+ services" />
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  </p>
+  <p><img src="./assets/tags/homelab.png" alt="Homelab Infrastructure tags" /></p>
   <p>A self-hosted media automation stack with Sonarr, Radarr, Lidarr, Prowlarr, qBittorrent, and Jellyfin — all wired together in Docker for hands-off media management.</p>
 </td>
 <td width="50%" valign="top">
   <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Homeserver and Dockge" />
   <h3>Homeserver &amp; Dockge</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-    <img src="https://img.shields.io/badge/Tailscale_SSH-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale SSH" />
-    <img src="https://img.shields.io/badge/Dockge-2E7D32?style=flat-square" alt="Dockge" />
-  </p>
+  <p><img src="./assets/tags/homeserver.png" alt="Homeserver and Dockge tags" /></p>
   <p>An always-on Ubuntu laptop homeserver managed over Tailscale SSH, with containers orchestrated through Dockge and monitored for thermals and reliability.</p>
 </td>
 </tr>
@@ -107,21 +99,13 @@
 <td width="50%" valign="top">
   <a href="https://kusekwa.space"><img src="./assets/kusekwa-space.png" width="100%" alt="kusekwa.space" /></a>
   <h3><a href="https://kusekwa.space">kusekwa.space</a></h3>
-  <p>
-    <img src="https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel" />
-    <img src="https://img.shields.io/badge/DNS-2F80ED?style=flat-square" alt="DNS" />
-    <img src="https://img.shields.io/badge/Email_Routing-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Routing" />
-  </p>
+  <p><img src="./assets/tags/kusekwa.png" alt="kusekwa.space tags" /></p>
   <p>My personal domain and infrastructure front door — Cloudflare Tunnel routing, DNS, SSL, and email routing for a fully self-managed web presence.</p>
 </td>
 <td width="50%" valign="top">
   <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Game Server" />
   <h3>Game Server</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Pelican_Panel-1DB9A0?style=flat-square" alt="Pelican Panel" />
-    <img src="https://img.shields.io/badge/Wings-555555?style=flat-square" alt="Wings" />
-    <img src="https://img.shields.io/badge/Crafty_Controller-4CAF50?style=flat-square" alt="Crafty Controller" />
-  </p>
+  <p><img src="./assets/tags/game-server.png" alt="Game Server tags" /></p>
   <p>A managed Minecraft game server setup with web-based panel control, backups, player management, and room to expand to other games.</p>
 </td>
 </tr>
@@ -129,20 +113,13 @@
 <td width="50%" valign="top">
   <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Live TV and IPTV" />
   <h3>Live TV / IPTV</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Dispatcharr-6C47FF?style=flat-square" alt="Dispatcharr" />
-    <img src="https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white" alt="Jellyfin" />
-  </p>
+  <p><img src="./assets/tags/live-tv.png" alt="Live TV / IPTV tags" /></p>
   <p>Live TV integrated into Jellyfin through Dispatcharr, with channel management and EPG handling for a cable-like streaming experience.</p>
 </td>
 <td width="50%" valign="top">
   <a href="https://spotify.kusekwa.space"><img src="./assets/spotify-mistral.png" width="100%" alt="Spotify AI Agent" /></a>
   <h3><a href="https://spotify.kusekwa.space">Spotify AI Agent</a></h3>
-  <p>
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" />
-    <img src="https://img.shields.io/badge/SSE-555555?style=flat-square" alt="SSE" />
-  </p>
+  <p><img src="./assets/tags/spotify.png" alt="Spotify AI Agent tags" /></p>
   <p>An AI-powered Spotify assistant built with Python, FastAPI, and Mistral, streaming responses live and deployed publicly in my infrastructure.</p>
 </td>
 </tr>
@@ -150,20 +127,13 @@
 <td width="50%" valign="top">
   <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Network Troubleshooting" />
   <h3>Network Troubleshooting</h3>
-  <p>
-    <img src="https://img.shields.io/badge/Router-555555?style=flat-square" alt="Router" />
-    <img src="https://img.shields.io/badge/Wi--Fi-1BA0D7?style=flat-square&logo=wifi&logoColor=white" alt="Wi-Fi" />
-    <img src="https://img.shields.io/badge/ISP-333333?style=flat-square" alt="ISP" />
-  </p>
+  <p><img src="./assets/tags/network.png" alt="Network Troubleshooting tags" /></p>
   <p>Real-world network diagnosis and fixes — from Wi-Fi and router issues to ISP blocks and connectivity constraints in a home lab environment.</p>
 </td>
 <td width="50%" valign="top">
   <a href="https://blog.kusekwa.space"><img src="./assets/blog-kusekwa-space.png" width="100%" alt="Blog" /></a>
   <h3><a href="https://blog.kusekwa.space">Blog</a></h3>
-  <p>
-    <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-    <img src="https://img.shields.io/badge/blog.kusekwa.space-111111?style=flat-square" alt="blog.kusekwa.space" />
-  </p>
+  <p><img src="./assets/tags/blog.png" alt="Blog tags" /></p>
   <p>A personal blog where I write about Linux, self-hosting, and lessons from building and maintaining my homelab.</p>
 </td>
 </tr>
