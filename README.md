@@ -33,18 +33,13 @@
 
 ## Proof at a glance
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Star</sub></td>
-<td width="25%" align="center"><strong>107</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="170" alt="Lusajo Kusekwa GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=thatkidriroo&hide_border=true&theme=transparent" height="170" alt="Lusajo Kusekwa GitHub streak" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="Lusajo Kusekwa GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&hide_border=true&theme=transparent" height="165" alt="Lusajo Kusekwa top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&hide_border=true&theme=transparent&langs_count=6" height="170" alt="Lusajo Kusekwa top languages" />
 </p>
 
 ## Selected work
