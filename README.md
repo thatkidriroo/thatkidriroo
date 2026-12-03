@@ -1,57 +1,113 @@
-<p align="center">
-  <a href="https://github.com/thatkidriroo">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Lusajo%20Kusekwa" alt="Hello! I&#39;m Lusajo Kusekwa" />
-  </a>
-</p>
+<div align="center">
 
-### 🚀 About Me
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · thatkidriroo</sub></p>
+<h1>Lusajo Kusekwa</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-🔭 &nbsp;I'm currently working on **Python projects**  
-🌱 &nbsp;I'm currently learning **Python**  
-👯 &nbsp;I'm looking to collaborate on **Python Projects**
+<p><a href="https://github.com/thatkidriroo">GitHub</a> &nbsp;·&nbsp; <a href="https://kusekwa.space">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/192436390?u=46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0&amp;v=4" width="180" alt="Lusajo Kusekwa GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-### 🛠️ Tech Stack
+<h2>What teams can evaluate quickly</h2>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Dart · HTML · C++</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>107 contributions · 26 active days</p></td>
+</tr>
+</table>
 
-### 🔗 Connect With Me
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-<p align="left">
-  <a href="https://instagram.com/lusajo.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@lusajo.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://kusekwa.space" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:lusajo@kusekwa.space" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<h2>Proof at a glance</h2>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=thatkidriroo&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-</p>
-
-### 📈 Contribution Graph
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>107</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thatkidriroo&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=thatkidriroo"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Lusajo Kusekwa GitHub proof metrics" />
+</picture></a>
 </p>
 
-### 💭 Dev Quote
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&repos=thatkidriroo%2Fmy-portfolio&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&repos=thatkidriroo%2Fmy-portfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="Lusajo Kusekwa selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/thatkidriroo/my-portfolio">my-portfolio</a></h3>
+<p>A selected public project.</p>
+<p><sub>HTML · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/thatkidriroo/my-portfolio">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Lusajo Kusekwa technology stack" />
+</picture>
 </p>
 
----
-<p align="center"><i>⭐️ From <a href="https://github.com/thatkidriroo">thatkidriroo</a></i></p>
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>43% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>10% of public code</sub></td>
+<td width="20%" align="center"><strong>Astro</strong><br /><sub>10% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>8% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=thatkidriroo&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192436390%3Fu%3D46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Lusajo Kusekwa contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/thatkidriroo">GitHub</a><br /><a href="https://kusekwa.space">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Lusajo Kusekwa · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=thatkidriroo">GitSkins</a></sub></p>
