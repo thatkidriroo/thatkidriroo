@@ -61,6 +61,21 @@
   <p><sub>HTML · Personal portfolio · Public</sub></p>
 </td>
 </tr>
+<tr>
+<td width="62%" valign="top">
+  <a href="https://projects.kusekwa.space">
+    <img src="./assets/projects-kusekwa-space.png" width="100%" alt="Preview of projects.kusekwa.space" />
+  </a>
+</td>
+<td width="38%" valign="top">
+  <h3><a href="https://projects.kusekwa.space">projects.kusekwa.space</a></h3>
+  <p>A dedicated project showcase documenting my homelab, infrastructure, and the systems I build and maintain.</p>
+  <p>
+    <a href="https://projects.kusekwa.space"><strong>Live site →</strong></a>
+  </p>
+  <p><sub>Projects · Homelab · Infrastructure</sub></p>
+</td>
+</tr>
 </table>
 
 ## Technical toolkit
