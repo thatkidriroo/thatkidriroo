@@ -78,6 +78,67 @@
 </tr>
 </table>
 
+## Projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+  <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Homelab Infrastructure" />
+  <h3>Homelab Infrastructure</h3>
+  <p><sub>The *arr stack · 10+ services</sub></p>
+  <p>A self-hosted media automation stack with Sonarr, Radarr, Lidarr, Prowlarr, qBittorrent, and Jellyfin — all wired together in Docker for hands-off media management.</p>
+</td>
+<td width="50%" valign="top">
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Homeserver and Dockge" />
+  <h3>Homeserver &amp; Dockge</h3>
+  <p><sub>Ubuntu · Tailscale SSH · Dockge</sub></p>
+  <p>An always-on Ubuntu laptop homeserver managed over Tailscale SSH, with containers orchestrated through Dockge and monitored for thermals and reliability.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://kusekwa.space"><img src="./assets/kusekwa-space.png" width="100%" alt="kusekwa.space" /></a>
+  <h3><a href="https://kusekwa.space">kusekwa.space</a></h3>
+  <p><sub>Cloudflare Tunnel · DNS · Email</sub></p>
+  <p>My personal domain and infrastructure front door — Cloudflare Tunnel routing, DNS, SSL, and email routing for a fully self-managed web presence.</p>
+</td>
+<td width="50%" valign="top">
+  <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Game Server" />
+  <h3>Game Server</h3>
+  <p><sub>Pelican Panel · Wings · Crafty Controller</sub></p>
+  <p>A managed Minecraft game server setup with web-based panel control, backups, player management, and room to expand to other games.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Live TV and IPTV" />
+  <h3>Live TV / IPTV</h3>
+  <p><sub>Dispatcharr · Jellyfin</sub></p>
+  <p>Live TV integrated into Jellyfin through Dispatcharr, with channel management and EPG handling for a cable-like streaming experience.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://spotify.kusekwa.space"><img src="./assets/spotify-kusekwa-space.png" width="100%" alt="Spotify AI Agent" /></a>
+  <h3><a href="https://spotify.kusekwa.space">Spotify AI Agent</a></h3>
+  <p><sub>FastAPI · Mistral · SSE</sub></p>
+  <p>An AI-powered Spotify assistant built with Python, FastAPI, and Mistral, streaming responses live and deployed publicly in my infrastructure.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Network Troubleshooting" />
+  <h3>Network Troubleshooting</h3>
+  <p><sub>Router · Wi-Fi · ISP</sub></p>
+  <p>Real-world network diagnosis and fixes — from Wi-Fi and router issues to ISP blocks and connectivity constraints in a home lab environment.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://blog.kusekwa.space"><img src="./assets/blog-kusekwa-space.png" width="100%" alt="Blog" /></a>
+  <h3><a href="https://blog.kusekwa.space">Blog</a></h3>
+  <p><sub>Astro · blog.kusekwa.space</sub></p>
+  <p>A personal blog where I write about Linux, self-hosting, and lessons from building and maintaining my homelab.</p>
+</td>
+</tr>
+</table>
+
 ## Technical toolkit
 
 <p align="center">
