@@ -51,7 +51,12 @@
 
 <table width="100%">
 <tr>
-<td width="100%" valign="top">
+<td width="58%" valign="top">
+  <a href="https://github.com/thatkidriroo/my-portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thatkidriroo&repo=my-portfolio&hide_border=true&theme=transparent" width="100%" alt="my-portfolio repository card" />
+  </a>
+</td>
+<td width="42%" valign="top">
 <h3><a href="https://github.com/thatkidriroo/my-portfolio">my-portfolio</a></h3>
 <p>A personal portfolio project showcasing my work and direction as a developer.</p>
 <p><sub>HTML · ⭐ 1 · 🍴 0</sub></p>
@@ -61,6 +66,10 @@
 </table>
 
 ## Technical toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart,html,cpp,astro,css,js,ts,git,github,vscode&perline=10" alt="Technical toolkit icons" />
+</p>
 
 <table width="100%">
 <tr>
