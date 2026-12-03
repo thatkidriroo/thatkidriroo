@@ -34,12 +34,12 @@
 ## Proof at a glance
 
 <p align="center">
-  <a href="#proof-at-a-glance"><img src="https://github-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="170" alt="GitHub stats" /></a>
-  <a href="#proof-at-a-glance"><img src="https://streak-stats.demolab.com?user=thatkidriroo&hide_border=true&theme=transparent" height="170" alt="GitHub streak" /></a>
+  <a href="#proof-at-a-glance"><img src="https://github-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&theme=transparent" height="170" alt="" /></a>
+  <a href="#proof-at-a-glance"><img src="https://streak-stats.demolab.com?user=thatkidriroo&hide_border=true&theme=transparent" height="170" alt="" /></a>
 </p>
 
 <p align="center">
-  <a href="#proof-at-a-glance"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&hide_border=true&theme=transparent&langs_count=6" height="170" alt="Top languages" /></a>
+  <a href="#proof-at-a-glance"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&hide_border=true&hide_title=true&theme=transparent&langs_count=6" height="170" alt="" /></a>
 </p>
 
 ## Selected work
