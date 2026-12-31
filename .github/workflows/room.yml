@@ -3,7 +3,7 @@ on:
   schedule:
     - cron: "17 * * * *"
   push:
-    paths: [room.py, .github/workflows/room.yml]
+    paths: [room.py, cards.py, .github/workflows/room.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,11 +12,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 room.py
+      - run: python3 room.py && python3 cards.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add room.svg
+          git add *.svg README.md
           git diff --cached --quiet || (git commit -m "redraw room" && git push)
