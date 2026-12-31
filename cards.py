@@ -114,9 +114,6 @@ if __name__ == "__main__":
             f.write(content)
     readme = f'''<img src="./room.svg" width="100%" alt="My room: live Dodoma weather, latest commits, and a cat">
 
-<sub>The window shows the weather in Dodoma. The monitor scrolls my latest commits, the shelf holds a book for each language I write.</sub><br>
-[GitHub](https://github.com/{USER}) · [Website](https://kusekwa.space)
-
 <img src="./about.svg" width="100%" alt="About and stats">
 
 **&gt; PROJECTS**
