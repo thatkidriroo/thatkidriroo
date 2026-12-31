@@ -1,169 +1,125 @@
-<div align="center">
+```{=html}
+<!--
+  Profile README for github.com/thatkidriroo
+  Create a repository named exactly: thatkidriroo
+  GitSkins live SVG sections use your public GitHub data.
+-->
+```
+::: {align="center"}
+```{=html}
+<!-- Animated GitSkins profile hero -->
+```
+`<img src="https://www.gitskins.com/api/section/hero?username=thatkidriroo&theme=studio" alt="Animated GitHub room and profile hero" width="100%" />`{=html}
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF</sub></p>
-<h1>Lusajo Kusekwa</h1>
-<h3>Frontend / Full-Stack Engineer</h3>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+```{=html}
 <p>
-  <a href="https://github.com/thatkidriroo">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://kusekwa.space">Website</a>
+```
+`<a href="https://kusekwa.space">`{=html}PERSONAL WEBSITE`</a>`{=html} ·
+`<a href="https://projects.kusekwa.space">`{=html}PROJECT
+ARCHIVE`</a>`{=html} ·
+`<a href="https://github.com/thatkidriroo">`{=html}GITHUB`</a>`{=html}
+
+```{=html}
 </p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/192436390?u=46c9ce0488c0eb64a9e2707de3fc8c8236ee32d0&v=4" width="180" alt="Lusajo Kusekwa avatar" />
-</td>
-</tr>
-</table>
+```
+:::
 
-</div>
+------------------------------------------------------------------------
 
-## What teams can evaluate quickly
+## ABOUT
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer focused on clean, practical interfaces.</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>4 public repositories · 1 star</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>107 contributions · 26 active days</p></td>
-</tr>
-</table>
+I'm **Lusajo D. Kusekwa**, a Python developer and Linux / homelab
+engineer interested in building, hosting, and maintaining useful
+systems.
 
-## Proof at a glance
+I work across Linux administration, Docker-based infrastructure,
+self-hosted services, networking, and web projects. I enjoy learning by
+building systems, troubleshooting them, and documenting what I learn.
 
-<p align="center">
-  <a href="#proof-at-a-glance"><img src="https://github-readme-stats.vercel.app/api?username=thatkidriroo&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&theme=transparent" height="170" alt="" /></a>
-  <a href="#proof-at-a-glance"><img src="https://streak-stats.demolab.com?user=thatkidriroo&hide_border=true&theme=transparent" height="170" alt="" /></a>
-</p>
+**Currently focused on:** Python, Linux system administration,
+automation, and expanding my homelab.
 
-<p align="center">
-  <a href="#proof-at-a-glance"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatkidriroo&layout=compact&hide_border=true&hide_title=true&theme=transparent&langs_count=6" height="170" alt="" /></a>
-</p>
+------------------------------------------------------------------------
 
-## Selected work
+## GITHUB AT A GLANCE
 
-<table width="100%">
-<tr>
-<td width="62%" valign="top">
-  <a href="https://kusekwa.space">
-    <img src="./assets/kusekwa-space.png" width="100%" alt="Preview of kusekwa.space" />
-  </a>
-</td>
-<td width="38%" valign="top">
-  <h3><a href="https://kusekwa.space">kusekwa.space</a></h3>
-  <p>My personal space on the web — a live portfolio presenting my work, skills, and the systems I build.</p>
-  <p>
-    <a href="https://kusekwa.space"><strong>Live site →</strong></a><br />
-    <a href="https://github.com/thatkidriroo/my-portfolio">Source repository →</a>
-  </p>
-  <p><sub>HTML · Personal portfolio · Public</sub></p>
-</td>
-</tr>
-<tr>
-<td width="62%" valign="top">
-  <a href="https://projects.kusekwa.space">
-    <img src="./assets/projects-kusekwa-space.png" width="100%" alt="Preview of projects.kusekwa.space" />
-  </a>
-</td>
-<td width="38%" valign="top">
-  <h3><a href="https://projects.kusekwa.space">projects.kusekwa.space</a></h3>
-  <p>A dedicated project showcase documenting my homelab, infrastructure, and the systems I build and maintain.</p>
-  <p>
-    <a href="https://projects.kusekwa.space"><strong>Live site →</strong></a>
-  </p>
-  <p><sub>Projects · Homelab · Infrastructure</sub></p>
-</td>
-</tr>
-</table>
+::: {align="center"}
+`<img src="https://www.gitskins.com/api/section/stats?username=thatkidriroo&theme=studio" alt="Live GitHub statistics" width="100%" />`{=html}
+:::
 
-## Projects
+------------------------------------------------------------------------
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-  <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Homelab Infrastructure" />
-  <h3>Homelab Infrastructure</h3>
-  <p><img src="./assets/tags/homelab.png" alt="Homelab Infrastructure tags" /></p>
-  <p>A self-hosted media automation stack with Sonarr, Radarr, Lidarr, Prowlarr, qBittorrent, and Jellyfin — all wired together in Docker for hands-off media management.</p>
-</td>
-<td width="50%" valign="top">
-  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Homeserver and Dockge" />
-  <h3>Homeserver &amp; Dockge</h3>
-  <p><img src="./assets/tags/homeserver.png" alt="Homeserver and Dockge tags" /></p>
-  <p>An always-on Ubuntu laptop homeserver managed over Tailscale SSH, with containers orchestrated through Dockge and monitored for thermals and reliability.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://kusekwa.space"><img src="./assets/kusekwa-space.png" width="100%" alt="kusekwa.space" /></a>
-  <h3><a href="https://kusekwa.space">kusekwa.space</a></h3>
-  <p><img src="./assets/tags/kusekwa.png" alt="kusekwa.space tags" /></p>
-  <p>My personal domain and infrastructure front door — Cloudflare Tunnel routing, DNS, SSL, and email routing for a fully self-managed web presence.</p>
-</td>
-<td width="50%" valign="top">
-  <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Game Server" />
-  <h3>Game Server</h3>
-  <p><img src="./assets/tags/game-server.png" alt="Game Server tags" /></p>
-  <p>A managed Minecraft game server setup with web-based panel control, backups, player management, and room to expand to other games.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Live TV and IPTV" />
-  <h3>Live TV / IPTV</h3>
-  <p><img src="./assets/tags/live-tv.png" alt="Live TV / IPTV tags" /></p>
-  <p>Live TV integrated into Jellyfin through Dispatcharr, with channel management and EPG handling for a cable-like streaming experience.</p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://spotify.kusekwa.space"><img src="./assets/spotify-mistral.png" width="100%" alt="Spotify AI Agent" /></a>
-  <h3><a href="https://spotify.kusekwa.space">Spotify AI Agent</a></h3>
-  <p><img src="./assets/tags/spotify.png" alt="Spotify AI Agent tags" /></p>
-  <p>An AI-powered Spotify assistant built with Python, FastAPI, and Mistral, streaming responses live and deployed publicly in my infrastructure.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1400&q=80" width="100%" alt="Network Troubleshooting" />
-  <h3>Network Troubleshooting</h3>
-  <p><img src="./assets/tags/network.png" alt="Network Troubleshooting tags" /></p>
-  <p>Real-world network diagnosis and fixes — from Wi-Fi and router issues to ISP blocks and connectivity constraints in a home lab environment.</p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://blog.kusekwa.space"><img src="./assets/blog-kusekwa-space.png" width="100%" alt="Blog" /></a>
-  <h3><a href="https://blog.kusekwa.space">Blog</a></h3>
-  <p><img src="./assets/tags/blog.png" alt="Blog tags" /></p>
-  <p>A personal blog where I write about Linux, self-hosting, and lessons from building and maintaining my homelab.</p>
-</td>
-</tr>
-</table>
+## SELECTED PROJECTS
 
-## Technical toolkit
+### Homelab Infrastructure
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dart,html,cpp,astro,css,js,ts,git,github,vscode&perline=10" alt="Technical toolkit icons" />
-</p>
+A self-hosted environment built around an always-on Ubuntu homeserver
+and 10+ Docker services. The stack includes media services, automation,
+remote administration, and container management through Dockge.
 
-## Consistency signal
+**Technologies:** Linux · Docker · Compose · Dockge · Tailscale
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/thatkidriroo" width="100%" alt="Lusajo Kusekwa contribution chart" />
-</p>
+### Homeserver & Infrastructure
 
----
+A repurposed laptop running as a homeserver, managed remotely over SSH.
+The setup is designed around reliability, resource limits, service
+monitoring, and keeping older hardware useful.
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle">
-<h2>Let’s build something useful</h2>
-<p>Open to thoughtful teams, ambitious products, and meaningful engineering work.</p>
-</td>
-<td width="38%" valign="middle" align="right">
-<a href="https://github.com/thatkidriroo">GitHub</a><br />
-<a href="https://kusekwa.space">Website</a>
-</td>
-</tr>
-</table>
+**Technologies:** Ubuntu Server · SSH · Tailscale · Docker
 
-<p align="center"><sub>Lusajo Kusekwa · Frontend / Full-Stack Engineer</sub></p>
+### Domain & Cloudflare Architecture
+
+The infrastructure behind `kusekwa.space`, including DNS, subdomain
+routing, Cloudflare Tunnel, SSL, and email routing.
+
+**Technologies:** Cloudflare · DNS · Tunnels · SSL
+
+### Game Server
+
+A self-managed game-server environment using Pelican Panel and Wings,
+with containerised deployment, backups, player management, and web-based
+administration.
+
+**Technologies:** Pelican Panel · Wings · Docker · Linux
+
+### Spotify AI Assistant
+
+An AI-powered Spotify assistant built with Python and FastAPI, using
+Mistral for streamed responses and deployed on personal infrastructure.
+
+**Technologies:** Python · FastAPI · Mistral · Spotify API
+
+::: {align="center"}
+`<a href="https://projects.kusekwa.space">`{=html}EXPLORE THE PROJECT
+ARCHIVE →`</a>`{=html}
+:::
+
+------------------------------------------------------------------------
+
+## TECHNOLOGY STACK
+
+::: {align="center"}
+`<img src="https://www.gitskins.com/api/section/stack?username=thatkidriroo&theme=studio" alt="Languages and technology stack from GitHub" width="100%" />`{=html}
+:::
+
+**Tools I work with:** Python · Linux · Bash · Docker · Git · Cloudflare
+· Networking
+
+------------------------------------------------------------------------
+
+## CONTRIBUTION ACTIVITY
+
+::: {align="center"}
+`<img src="https://www.gitskins.com/api/section/heatmap?username=thatkidriroo&theme=studio" alt="Animated GitHub contribution graph" width="100%" />`{=html}
+:::
+
+------------------------------------------------------------------------
+
+## FIND ME
+
+::: {align="center"}
+`<a href="https://kusekwa.space">`{=html}kusekwa.space`</a>`{=html} ·
+`<a href="https://projects.kusekwa.space">`{=html}projects.kusekwa.space`</a>`{=html}
+·
+`<a href="https://github.com/thatkidriroo">`{=html}github.com/thatkidriroo`</a>`{=html}
+:::
